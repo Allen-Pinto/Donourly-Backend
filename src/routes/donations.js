@@ -1,5 +1,5 @@
 import express from "express";
-import Donation from "../models/donation.js";
+import Donation from "../models/Donation.js";
 import AdminNotification from "../models/Admin.js";
 
 const router = express.Router();
