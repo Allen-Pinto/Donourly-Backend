@@ -1,5 +1,5 @@
 import express from "express";
-import Requirement from "../models/requirement.js";
+import Requirement from "../models/Requirement.js";
 import AdminNotification from "../models/Admin.js";
 
 const router = express.Router();

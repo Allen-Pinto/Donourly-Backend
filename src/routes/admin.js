@@ -1,7 +1,7 @@
 import express from "express";
-import Donation from "../models/donation.js";
-import Requirement from "../models/requirement.js";
-import Receiver from "../models/receiver.js";
+import Donation from "../models/Donation.js";
+import Requirement from "../models/Requirement.js";
+import Receiver from "../models/Receiver.js";
 import AdminNotification from "../models/Admin.js";
 
 const router = express.Router();

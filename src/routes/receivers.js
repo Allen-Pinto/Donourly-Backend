@@ -1,5 +1,5 @@
 import express from "express";
-import Receiver from "../models/receiver.js";
+import Receiver from "../models/Receiver.js";
 
 const router = express.Router();
 
